@@ -8,7 +8,7 @@ import type {
 export class QualpayApi implements ICredentialType {
 	name = 'N8nDevQualpayApi';
 
-	displayName = 'qualpay API';
+	displayName = 'Qualpay API';
 
 	icon: Icon = { light: 'file:../nodes/Qualpay/qualpay.png', dark: 'file:../nodes/Qualpay/qualpay.dark.png' };
 
@@ -22,7 +22,7 @@ export class QualpayApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'https://api.example.com',
-			description: 'The base URL of your qualpay API server',
+			description: 'The base URL of your Qualpay API server',
 		},
 		{
 			displayName: 'API Key',

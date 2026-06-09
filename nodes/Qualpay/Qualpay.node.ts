@@ -3,14 +3,14 @@ import { NodeConnectionTypes, type INodeType, type INodeTypeDescription } from '
 
 export class Qualpay implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'qualpay',
+		displayName: 'Qualpay',
 		name: 'N8nDevQualpay',
 		icon: { light: 'file:./qualpay.png', dark: 'file:./qualpay.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'This document describes the Qualpay Payment Gateway API',
-		defaults: { name: 'qualpay' },
+		defaults: { name: 'Qualpay' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
